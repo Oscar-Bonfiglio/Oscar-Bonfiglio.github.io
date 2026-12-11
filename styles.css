@@ -99,7 +99,10 @@ h1 {
   --card-accent-ink: #fff;
   color: var(--card-ink);
 }
-.card:nth-child(1) { background: #ffffff; }
+.card:nth-child(1) { 
+  background: #ffffff; 
+}
+
 .card:nth-child(2) {
   background: var(--red);
   --card-ink: #fff;
@@ -107,12 +110,43 @@ h1 {
   --card-accent: var(--gold);
   --card-accent-ink: #1a1414;
 }
-.card:nth-child(3) { background: var(--gold); --card-muted: #3d3320; }
+.card:nth-child(3) { 
+  background: var(--gold); 
+  --card-ink: #fff;
+  --card-muted: #f0d6d6;
+  --card-accent: var(--i);
+  --card-accent-ink: #1a1414;
+}
 
-.card h3 { font-size: 1.9rem; margin: 0 0 10px; letter-spacing: -0.02em; }
-.card p { margin: 0; max-width: 52ch; color: var(--card-muted); }
-.tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 0; padding: 0; list-style: none; }
-.tags li { border: 1px solid currentColor; border-radius: 999px; padding: 3px 12px; font-size: 0.85rem; }
+.card:nth-child(4){
+  background: var(#ffffff);
+  --card-accent: var(--red); 
+  --card-muted: #1a1414;
+}
+
+.card h3 { 
+  font-size: 1.9rem; margin: 0 0 10px; letter-spacing: -0.02em; 
+}
+.card p { 
+  margin: 0; 
+  max-width: 52ch; 
+  color: var(--card-muted); 
+}
+
+.tags { 
+  display: flex; 
+  flex-wrap: wrap; 
+  gap: 8px; margin: 
+  20px 0 0; 
+  padding: 0; 
+  list-style: none; 
+}
+.tags li { 
+  border: 1px solid currentColor; 
+  border-radius: 999px; padding: 3px 12px; 
+  font-size: 0.85rem; 
+}
+
 .btn {
   display: inline-block;
   margin-top: 24px;
@@ -138,11 +172,38 @@ h1 {
   padding: 4px 0 4px 20px;
 }
 .skills h2,
-.aboutMe h2 { font-size: 1.2rem; margin: 0 0 12px; }
-.skills ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
-.skills li { font-size: 1.1rem; font-weight: 600; }
-.skills li::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 10px; background: var(--gold); border-radius: 50%; }
-.aboutMe p { margin: 0 0 8px; font-size: 1.1rem; font-weight: 600; }
+.aboutMe h2 { 
+  font-size: 1.2rem; 
+  margin: 0 0 12px; 
+}
+
+.skills ul { 
+  list-style: none; 
+  margin: 0; padding: 0; 
+  display: grid; 
+  gap: 10px; 
+}
+
+.skills li { 
+  font-size: 1.1rem; 
+  font-weight: 600; 
+}
+
+.skills li::before { 
+  content: ""; 
+  display: inline-block; 
+  width: 10px; 
+  height: 10px; 
+  margin-right: 10px; 
+  background: var(--gold); 
+  border-radius: 50%; 
+}
+
+.aboutMe p {
+   margin: 0 0 8px; 
+   font-size: 1.1rem; 
+   font-weight: 600; 
+}
 
 /* Footer */
 footer {
