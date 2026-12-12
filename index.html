@@ -8,119 +8,156 @@
 
     <script>
         (function () {
-        var t = "light";
-        try { t = localStorage.getItem("portfolio-theme") || "light"; } catch (e) {}
-        document.documentElement.setAttribute("data-theme", t);
+            var t = "light";
+            try {
+                t = localStorage.getItem("portfolio-theme") || "light";
+            } catch (e) {}
+            document.documentElement.setAttribute("data-theme", t);
         })();
     </script>
-
 </head>
 
 <body>
     <button class="theme-switch" id="themeToggle" type="button" role="switch" aria-checked="false" aria-label="Dark mode">
-    <span class="icon sun" aria-hidden="true">☀</span>
-    <span class="icon moon" aria-hidden="true">☾</span>
-    <span class="thumb"></span>
+        <span class="icon sun" aria-hidden="true">☀</span>
+        <span class="icon moon" aria-hidden="true">☾</span>
+        <span class="thumb"></span>
     </button>
-    
-    <header class="hero">
-    <div>
-        <h1>Oscar Bonfiglio</h1>
-        <p> California State University San Marocs</p>
-        <p>Computer science student building software with Python, C++, and Django.</p>
 
-      <div class="cue">Scroll to see my projects</div>
-    </div>
-  </header>
+    <!-- PAGE 1: Name & school -->
+    <header class="page hero" id="home">
+        <div>
+            <h1>Oscar Bonfiglio</h1>
+            <p>California State University San Marcos</p>
+            <p>Computer Science &amp; Math Student</p>
 
-  <main class="work">
-    <section aria-labelledby="proj">
-      <h2 id="proj">Projects</h2>
-      <div class="stack">
-        <article class="card" style="--i:0">
-          <div>
-            <h3>My Website</h3>
-            <p>I created my personal website to showcase who I am, the projects I’ve built, and the skills I’m developing as a programmer. 
-              It serves as a central place for visitors to learn about my work, explore my projects, and see my growth as a developer.</p>
-            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Flask</li></ul>
-          </div>
-          <a class="btn" href="https://oscarbonfiglio.com" target="_blank" rel="noopener">
-             Visit site
-          </a>
-        </article>
+            <div class="cue">Scroll to learn more</div>
+        </div>
+    </header>
 
-        <article class="card" style="--i:1">
-          <div>
-            <h3>Radar Intercept</h3>
-            <p>A 2D C++ simulation of radar tracking and missile interception. Pilot an aircraft, 
-              detect nearby targets with a rotating radar sweep, and launch guided missiles in a real-time SDL2 environment.</p>
-            <ul class="tags"><li>C++</li><li>SDL2 </li></ul>
-          </div>
-          <a class="btn" href="https://github.com/Oscar-Bonfiglio/Radar_Intercept" target="_blank" rel="noopener">View code</a>
-        </article>
+    <!-- PAGE 2: About me -->
+    <section class="About-Me-Page" id="about" aria-labelledby="about-title">
+      <div class="about-inner">
+        <div class="about-text reveal from-left">
+          <h2 id="about-title">About Me</h2>
+            <p>I'm a Computer Science major and Math minor with a passion for coding, problem-solving, and building projects that bring ideas to life. I'm particularly interested
+                in embedded engineering and systems engineering. I enjoy challenging myself through programming and mathematics and also exploring how computers work at both the software and hardware levels,
+                and developing my technical skills. I'm always looking for opportunities to learn, build meaningful projects, and grow as an
+                aspiring embedded or systems engineer. Outside of technology, I'm a big football fan and enjoy exploring ways to combine my interests in sports and software.
+            </p>
+        </div>
 
-        <article class="card" style="--i:2">
-          <div>
-            <h3>NFL Simulator</h3>
-            <p>NFL Sim is an interactive NFL-style season simulator built with Python and Flask. Users can create a full 18-week season, 
-              simulate individual games or entire seasons, follow team standings and statistics, 
-              build playoff brackets, and crown a Super Bowl champion. The project includes customizable team ratings, 
-              weather effects, realistic football scoring, and a browser-based control room for managing the simulation.</p>
-            <ul class="tags"><li>Python</li> <li>JavaScript</li> <li>HTML</li> <li>CSS</li></ul>
-          </div>
-          <a class="btn" href="https://github.com/Oscar-Bonfiglio/NFL_Simulator" target="_blank" rel="noopener">View code</a>
-        </article>
-
-        <article class="card" style="--i:4">
-          <div>
-            <h3>OutVentory - Inventory Management Web Application</h3>
-            <p>Collaborated in a group to develop OutVentory, a web-based inventory management application designed to help companies efficiently organize, 
-              track, and manage their inventory. Built using the Django framework and Python for the backend, with HTML and CSS for the frontend. 
-              Developed as part of CS370 (Software Engineering), where our team applied software development principles and collaborated throughout 
-              the project. Presented a live demonstration of the completed application to the entire class.</p>
-            <ul class="tags"><li>Django</li><li>Python</li><li>JavaScript</li><li>CSS</li><li>SQLite</li></ul>
-          </div>
-          <a class="btn" href="https://github.com/Jer-Pha/CS370-Fall2026-Team12-OutVentory" target="_blank" rel="noopener">View code</a>
-        </article>
+        <div class="about-photo reveal from-right">
+          <img src="images/LinkedIn_Headshot.png" alt="Photo of Oscar Bonfiglio">
+        </div>
 
       </div>
-
     </section>
 
-    <div class="sidebar">
-      <aside class="skills" aria-labelledby="sk">
-        <h2 id="sk">Skills</h2>
-        <ul>
-          <li>Python</li>
-          <li>C++/C</li>
-          <li>Flask</li>
-          <li>Django</li>
-          <li>MIPS Assembly</li>
-          <li>SQL</li>
-          <li>JavaScript</li>
-        </ul>
-      </aside>
+    <!-- PAGE 3: Projects + Skills -->
+    <main class="page work" id="projects">
+        <section aria-labelledby="proj">
+            <h2 id="proj">Projects</h2>
+            <div class="stack">
 
-      <aside class="aboutMe" aria-labelledby="about">
-        <h2 id="about">About Me</h2>
-        <p>I'm a Computer Science major with a passion for coding, problem-solving, and building projects that bring ideas to life. I'm particularly interested 
-          in embedded engineering and systems engineering, where software meets hardware to create real-world solutions. I enjoy challenging myself 
-          through programming and mathematics, exploring how computers work at both the software and hardware levels, 
-          and continuously developing my technical skills. I'm always looking for opportunities to learn, build meaningful projects, and grow as an 
-          aspiring embedded or systems engineer. Outside of technology, I'm a big football fan and enjoy exploring ways to combine my interests in sports and software.</p>
-      </aside>
-    </div>
-  </main>
+                <article class="card" style="--card:0">
+                    <div>
+                        <h3>My Website</h3>
+                        <p>I created my personal website to showcase who I am, the projects I’ve built, and the skills I’m developing as a programmer.
+                            It serves as a central place for visitors to learn about my work, explore my projects, and see my growth as a developer.
+                        </p>
+                        <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                    </div>
+                    <a class="btn" href="https://oscarbonfiglio.com" target="_blank" rel="noopener">Visit site</a>
+                </article>
 
-  <footer>
-    <nav aria-label="Contact links">
-      <a href="https://github.com/Oscar-Bonfiglio" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://www.linkedin.com/in/oscar-bonfiglio-75378127b/" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="mailto:oscarbonfiglio09@gmail.com">Gmail</a>
-    </nav>
-    <small>© 2026 Oscar Bonfiglio</small>
-  </footer>
+                <article class="card" style="--card:1">
+                    <div>
+                        <h3>Radar Intercept</h3>
+                        <p>A 2D C++ simulation of radar tracking and missile interception. Pilot an aircraft,
+                            detect nearby targets with a rotating radar sweep, and launch guided missiles in a real-time SDL2 environment.
+                        </p>
+                        <ul class="tags"><li>C++</li><li>SDL2</li></ul>
+                    </div>
+                    <a class="btn" href="https://github.com/Oscar-Bonfiglio/Radar_Intercept" target="_blank" rel="noopener">View code</a>
+                </article>
 
-  <script src="scripts.js"></script>
+                <article class="card" style="--card:2">
+                    <div>
+                        <h3>NFL Simulator</h3>
+                        <p>NFL Sim is an interactive NFL-style season simulator built with Python and Flask. Users can create a full 18-week season,
+                            simulate individual games or entire seasons, follow team standings and statistics,
+                            build playoff brackets, and crown a Super Bowl champion. The project includes customizable team ratings,
+                            weather effects, realistic football scoring, and a browser-based control room for managing the simulation.
+                        </p>
+                        <ul class="tags"><li>Python</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Flask</li></ul>
+                    </div>
+                    <a class="btn" href="https://the-football-sim.onrender.com/" target="_blank" rel="noopener">Visit Site</a>
+                </article>
+
+                <article class="card" style="--card:3">
+                    <div>
+                        <h3>OutVentory (Inventory Manager)</h3>
+                        <p>Collaborated in a group to develop OutVentory, a web-based inventory management application designed to help companies efficiently organize,
+                            track, and manage their inventory. Built using the Django framework and Python for the backend, with HTML and CSS for the frontend.
+                            Developed as part of CS370 (Software Engineering), where our team applied software development principles and collaborated throughout
+                            the project. Presented a live demonstration of the completed application to the entire class.
+                        </p>
+                        <ul class="tags"><li>Django</li><li>Python</li><li>JavaScript</li><li>CSS</li><li>SQLite</li></ul>
+                    </div>
+                    <a class="btn" href="https://github.com/Jer-Pha/CS370-Fall2026-Team12-OutVentory" target="_blank" rel="noopener">View code</a>
+                </article>
+
+            </div>
+        </section>
+
+        <div class="sidebar">
+          <aside class="skills" aria-labelledby="sk">
+              <div class="skills-group">
+                <h3>Languages</h3>
+                  <ul>
+                  <li>Python</li>
+                  <li>C++/C</li>
+                  <li>MIPS Assembly</li>
+                  <li>SQL</li>
+                  <li>JavaScript</li>
+                  </ul>
+              </div>
+
+        <div class="skills-group">
+            <h3>Frameworks</h3>
+            <ul>
+                <li>Flask</li>
+                <li>Django</li>
+            </ul>
+        </div>
+
+        <div class="skills-group">
+            <h3>Concepts</h3>
+            <ul>
+                <li>Calculus I-III</li>              
+                <li>Linear Algebra</li>
+                <li>Intermediate Linear Algebra</li>
+                <li>Discrete Mathematics</li>
+                <li>Data Structures & Algorithms</li>
+                <li>Operating Systems</li>
+                <li>Embedded Systems</li>
+                <li>Computer Architecture </li>
+            </ul>
+        </div>
+    </aside>
+</div>
+    </main>
+
+    <footer>
+        <nav aria-label="Contact links">
+            <a href="https://github.com/Oscar-Bonfiglio" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/oscar-bonfiglio-75378127b/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="mailto:oscarbonfiglio09@gmail.com">Gmail</a>
+        </nav>
+        <small>© 2026 Oscar Bonfiglio</small>
+    </footer>
+
+    <script src="scripts.js"></script>
 </body>
 </html>
