@@ -358,3 +358,84 @@ footer small { color: #f0d6d6; }
   html { scroll-behavior: auto; }
   .theme-switch, .theme-switch .thumb { transition: none; }
 }
+
+/* =========================================================
+   9. IPHONE / MOBILE POLISH
+   ========================================================= */
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { overflow-x: clip; -webkit-tap-highlight-color: transparent; }
+
+.theme-switch {
+  top: calc(12px + env(safe-area-inset-top, 0px));
+  right: calc(12px + env(safe-area-inset-right, 0px));
+}
+footer {
+  padding-bottom: calc(40px + env(safe-area-inset-bottom, 0px));
+}
+
+@media (max-width: 760px) {
+
+  html { scroll-snap-type: none; }
+
+  /* HERO */
+  .hero { padding: 96px 20px 64px; }
+  .hero p { font-size: 1.05rem; }
+
+  /* ABOUT: stack into one column (this had no mobile layout before) */
+  .About-Me-Page {
+    min-height: auto;
+    padding: 64px 20px;
+  }
+  .about-inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .about-photo { order: -1; }            
+  .about-photo img {
+    max-width: 280px;
+    margin: 0 auto;                       
+  }
+  .about-text { padding-left: 18px; }
+  .about-text h2 { font-size: 1.7rem; }
+  .about-text p { font-size: 1.05rem; line-height: 1.7; }
+
+  
+  .js .reveal.from-left,
+  .js .reveal.from-right {
+    transform: translateY(32px);
+    transition-delay: 0s;
+  }
+
+  /* PROJECTS + SKILLS */
+  .work {
+    padding: 24px 20px 80px;
+    gap: 28px;
+  }
+  .sidebar {
+    position: static;
+    max-height: none;                      
+    overflow: visible;
+    order: -1;                             
+  }
+
+  .card {
+    top: calc(env(safe-area-inset-top, 0px) + 64px + var(--card) * 20px);
+    min-height: 300px;
+    padding: 24px;
+    margin-bottom: 40px;
+    border-radius: 18px;
+  }
+  .card h3 { font-size: 1.5rem; }
+  .tags li { font-size: 0.8rem; }
+
+  .btn {
+    min-height: 44px;
+    padding: 12px 22px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  /* FOOTER */
+  footer nav { gap: 20px; }
+}
